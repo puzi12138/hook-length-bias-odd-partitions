@@ -140,7 +140,7 @@ Consequently $`D_k(n)\sim M(n)/(2k(k+1))`$ as $`n\to\infty`$ with $`k`$ fixed. I
 
 **Theorem.** For every even $`k\ge2`$, the following finite calculation returns an integer $`U(k)`$ such that $`D_k(n)\gt 0`$ for every $`n\ge U(k)`$. Thus all negative differences can be found by exact coefficient extraction in the range $`0\le n\lt U(k)`$.
 
-Put $`R=R_k-R_{k+1}`$ and $`L=2\operatorname{lcm}(1,\ldots,k+1)`$. Every denominator in the arm-length formula is of the form $`1-q^{2u}`$ with $`1\le u\le k+1`$, so $`P(q)=(1-q^L)R(q)`$ is a polynomial with integer coefficients.
+Put $`R=R_k-R_{k+1}`$ and take $`L`$ to be twice the least common multiple of $`1,\ldots,k+1`$. Every denominator in the arm-length formula is of the form $`1-q^{2u}`$ with $`1\le u\le k+1`$, so $`P(q)=(1-q^L)R(q)`$ is a polynomial with integer coefficients.
 
 **Computing the increment.** At $`q=1`$, $`G(v,w)`$ becomes $`\binom vw`$ and $`(1-q)/(1-q^{2u})\to1/(2u)`$. The contribution of arm $`a`$ to $`\lim_{q\to1}(1-q)R_h(q)`$ is therefore
 
@@ -201,8 +201,7 @@ Write $`A_h(d)=H_h(h+d)`$, where $`d`$ counts the cells outside the marked hook.
 ```math
 A_{h+2}(d)-A_h(d)=
 \begin{cases}
-p(m),&d=2m,\\
-0,&d=2m+1.
+p(m),&d=2m,\\ 0,&d=2m+1.
 \end{cases}
 ```
 
@@ -210,8 +209,7 @@ Number rows from the top and columns from the left, starting at 1. Suppose the m
 
 ```math
 \begin{aligned}
-h&=L-j+1+b,\\
-d&=U+(j-1)+\sum_{a=1}^{b}(s_a-1)+T.
+h&=L-j+1+b,\\ d&=U+(j-1)+\sum_{a=1}^{b}(s_a-1)+T.
 \end{aligned}
 ```
 
@@ -223,8 +221,7 @@ To describe the full target, write $`h'=h+2`$, so $`h'\ge3`$ and $`h'\ge d+2`$. 
 
 ```math
 \begin{aligned}
-d&\ge j-1+(L-1)+2(b-1),\\
-d-h'&\ge 2j+b-5\ge0.
+d&\ge j-1+(L-1)+2(b-1),\\ d-h'&\ge 2j+b-5\ge0.
 \end{aligned}
 ```
 
@@ -257,8 +254,7 @@ The classical partition estimates give the following bounds for $`m\ge1`$. Here 
 
 ```math
 \begin{aligned}
-Q(m)&\asymp m^{-3/4}e^{\pi\sqrt{m/3}},\\
-p(m)&\asymp m^{-1}e^{\pi\sqrt{2m/3}}.
+Q(m)&\asymp m^{-3/4}e^{\pi\sqrt{m/3}},\\ p(m)&\asymp m^{-1}e^{\pi\sqrt{2m/3}}.
 \end{aligned}
 ```
 

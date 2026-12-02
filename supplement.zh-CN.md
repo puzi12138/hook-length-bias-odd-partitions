@@ -140,7 +140,7 @@ M(n)=\frac{3^{1/4}}{2\pi n^{1/4}}\exp\!\left(\pi\sqrt{n/3}\right),
 
 **定理。** 对每个偶数 $`k\ge2`$，下述有限计算给出整数 $`U(k)`$，使一切 $`n\ge U(k)`$ 均有 $`D_k(n)\gt 0`$。在 $`0\le n\lt U(k)`$ 上精确提取系数，即可找出全部负差。
 
-令 $`R=R_k-R_{k+1}`$，取 $`L=2\operatorname{lcm}(1,\ldots,k+1)`$。臂长公式中的分母均为 $`1-q^{2u}`$，且 $`1\le u\le k+1`$，所以 $`P(q)=(1-q^L)R(q)`$ 是整系数多项式。
+令 $`R=R_k-R_{k+1}`$，令 $`L`$ 为 $`1,\ldots,k+1`$ 的最小公倍数的两倍。臂长公式中的分母均为 $`1-q^{2u}`$，且 $`1\le u\le k+1`$，所以 $`P(q)=(1-q^L)R(q)`$ 是整系数多项式。
 
 **计算公差。** 当 $`q\to1`$ 时，$`G(v,w)\to\binom vw`$ 且 $`(1-q)/(1-q^{2u})\to1/(2u)`$。给定臂长 $`a`$ 对 $`\lim_{q\to1}(1-q)R_h(q)`$ 的贡献为
 
@@ -201,8 +201,7 @@ U(k)=\max\{N,\ 1+\max E+S(N)\}.
 ```math
 A_{h+2}(d)-A_h(d)=
 \begin{cases}
-p(m),&d=2m,\\
-0,&d=2m+1.
+p(m),&d=2m,\\ 0,&d=2m+1.
 \end{cases}
 ```
 
@@ -210,8 +209,7 @@ p(m),&d=2m,\\
 
 ```math
 \begin{aligned}
-h&=L-j+1+b,\\
-d&=U+(j-1)+\sum_{a=1}^{b}(s_a-1)+T.
+h&=L-j+1+b,\\ d&=U+(j-1)+\sum_{a=1}^{b}(s_a-1)+T.
 \end{aligned}
 ```
 
@@ -223,8 +221,7 @@ d&=U+(j-1)+\sum_{a=1}^{b}(s_a-1)+T.
 
 ```math
 \begin{aligned}
-d&\ge j-1+(L-1)+2(b-1),\\
-d-h'&\ge 2j+b-5\ge0.
+d&\ge j-1+(L-1)+2(b-1),\\ d-h'&\ge 2j+b-5\ge0.
 \end{aligned}
 ```
 
@@ -257,8 +254,7 @@ A_h(d)\le C(d+1)Q(d)
 
 ```math
 \begin{aligned}
-Q(m)&\asymp m^{-3/4}e^{\pi\sqrt{m/3}},\\
-p(m)&\asymp m^{-1}e^{\pi\sqrt{2m/3}}.
+Q(m)&\asymp m^{-3/4}e^{\pi\sqrt{m/3}},\\ p(m)&\asymp m^{-1}e^{\pi\sqrt{2m/3}}.
 \end{aligned}
 ```
 
