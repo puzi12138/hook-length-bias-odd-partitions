@@ -127,7 +127,7 @@ B_A=\frac{q^A}{1-q^{2A}}=\frac1{2\sinh(Az)},\qquad w_i=\frac{1-q}{1-q^{2i+2}}.
 ```
 
 ```math
-G(A,i)=q^{A+i}\binom{A-1}{i}_{\!x}(q;x)_i\qquad(0\le i<A).
+G(A,i)=q^{A+i}\binom{A-1}{i}_{\!x}(q;x)_i\qquad(0\le i\lt A).
 ```
 
 为写出索引，令 $`X_i=G(k-i,i)`$，$`Y_i=G(k-1-i,i)`$，$`Z_i=G(r,i)`$。有精确恒等式

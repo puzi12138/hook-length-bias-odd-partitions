@@ -127,7 +127,7 @@ B_A=\frac{q^A}{1-q^{2A}}=\frac1{2\sinh(Az)},\qquad w_i=\frac{1-q}{1-q^{2i+2}}.
 ```
 
 ```math
-G(A,i)=q^{A+i}\binom{A-1}{i}_{\!x}(q;x)_i\qquad(0\le i<A).
+G(A,i)=q^{A+i}\binom{A-1}{i}_{\!x}(q;x)_i\qquad(0\le i\lt A).
 ```
 
 To keep track of the indices, put $`X_i=G(k-i,i)`$, $`Y_i=G(k-1-i,i)`$ and $`Z_i=G(r,i)`$. Then the following identity holds.
