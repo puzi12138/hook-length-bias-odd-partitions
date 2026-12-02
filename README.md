@@ -4,6 +4,8 @@
 
 [Further results on adjacent hook lengths](supplement.md) give the complete sign for length 8, the last negative sizes for even lengths 10 through 20, and bounds for general even lengths.
 
+As the even hook length grows, the last negative size has order $`k^2/(\log k)^2`$. [Proof of the matching bounds](growth.md)
+
 Among the partitions of 13 into odd parts, five cells have hook length 10 and six have hook length 11. This disproves Conjecture 1.7 as stated by Wenxia Qu and Wenston J. T. Zang in arXiv:2501.13753v1. Writing $`H_k(n)`$ for their $`b_{2,k}(n)`$, the conjecture asks whether $`H_k(n)\ge H_{k+1}(n)`$ for every even $`k\ge8`$ and every integer $`n\ge0`$ with $`n\ne k+1`$. The choice $`k=10`$, $`n=13`$ meets those conditions. [Qu and Zang, Conjecture 1.7](https://arxiv.org/html/2501.13753v1#S1.Thmthm7)
 
 ## Counting the hooks

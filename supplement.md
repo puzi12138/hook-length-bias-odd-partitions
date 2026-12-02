@@ -2,6 +2,8 @@
 
 **English** · [简体中文](supplement.zh-CN.md) · [Counterexample at size 13](README.md)
 
+The second supplement determines the growth order of the last negative size as $`k`$ increases through even values. [Matching lower and upper bounds](growth.md)
+
 Let $`H_h(n)`$ count cells of hook length $`h`$ among all partitions of $`n`$ into odd parts, with repetitions allowed. Write $`D_k(n)=H_k(n)-H_{k+1}(n)`$. Qu and Zang proved $`D_k(n)\ge0`$ away from $`n=k+1`$ for $`k=4,6`$, and asked whether the same holds for every even $`k\ge8`$. We prove it for $`k=8`$ and give a counterexample for every even $`k\ge10`$. For the latter parameters we study the last size at which the difference is negative. [Qu and Zang, Theorems 1.5–1.6 and Conjecture 1.7](https://arxiv.org/html/2501.13753v1#S1)
 
 ## A counterexample for every even index from ten onward
